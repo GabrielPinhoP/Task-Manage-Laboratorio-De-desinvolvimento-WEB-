@@ -1,0 +1,79 @@
+.tasks {
+  padding: 20px 0;
+}
+
+.statsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.statItem {
+  text-align: center;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.statNumber {
+  display: block;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #3498db;
+  margin-bottom: 5px;
+}
+
+.statLabel {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+}
+
+.filterContainer {
+  display: flex;
+  justify-content: center;
+}
+
+.filterButtons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tasksList {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 40px;
+  background-color: white;
+  border-radius: 10px;
+  color: #7f8c8d;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .filterButtons {
+    width: 100%;
+  }
+  
+  .filterButtons button {
+    flex: 1;
+    min-width: 120px;
+  }
+  
+  .statsContainer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .statItem {
+    padding: 10px;
+  }
+  
+  .statNumber {
+    font-size: 1.5rem;
+  }
+}
